@@ -3,3 +3,12 @@ build/
 local.properties
 .idea/
 *.iml
+
+# Signing keys and OS files
+*.jks
+*.keystore
+keystore.properties
+.DS_Store
+captures/
+*.apk
+*.aab
